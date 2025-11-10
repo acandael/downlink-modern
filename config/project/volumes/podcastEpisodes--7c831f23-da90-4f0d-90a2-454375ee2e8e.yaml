@@ -39,8 +39,9 @@ settings:
   optimiseUrlPattern: ''
   projectSlug: ''
   securityKey: ''
+  subfolder: local/podcast-episodes/
 sortOrder: 1
 titleTranslationKeyFormat: null
 titleTranslationMethod: null
 type: servd\AssetStorage\Volume
-url: 'https://cdn2.assets-servd.host/'
+url: 'https://webmoov-modern.files.svdcdn.com'

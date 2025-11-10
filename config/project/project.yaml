@@ -1,4 +1,4 @@
-dateModified: 1762629932
+dateModified: 1762763444
 email:
   fromEmail: ryan@mijingo.com
   fromName: Downlink
@@ -23,12 +23,14 @@ plugins:
     enabled: true
     schemaVersion: 2.0.5
     settings:
+      adjustFeedmeLogs: ''
       assetsEnvironment: ''
       assetsEnvironmentOverwrite: ''
       cacheClearMode: full
       clearCachesOnSave: always
       disableDynamic: ''
       disableTransforms: ''
+      imageAutoConversion: webp
       injectCors: '1'
       projectSlug: $SERVD_PROJECT_SLUG
       securityKey: $SERVD_SECURITY_KEY
